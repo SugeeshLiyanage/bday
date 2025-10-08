@@ -1,0 +1,5 @@
+f1 = input("enter jack's birthday date")
+f2 = input("enter caleb birthday date")
+f3 = input("enter mike's birthday date")
+f4 = input("enter bob birthday date")
+f5 = input("enter your birthday date")
